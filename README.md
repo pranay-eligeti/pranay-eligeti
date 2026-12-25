@@ -1,47 +1,42 @@
 # Pranay Eligeti
 
-**Applied AI & Automation Engineer | Python | Agentic AI & MCP | RAG & LLM Evaluation | FastAPI | AI Systems**
+**Applied AI & Automation Engineer** · Python · Data Pipelines · API Integration
 
-I build applied AI and automation systems that connect models, retrieval, evaluation, APIs, and controlled actions through reliable Python engineering.
+Mumbai · Open to remote work
 
-## What I Build
+I build AI and automation software that can be checked: retrieval that cites what it used, evaluation that fails a build, and tool calls a model cannot approve for itself. Final-year B.E. Computer Engineering student (graduating March 2027) with remote work experience in data and workflow automation.
 
-- **Agentic AI and tool integration:** typed MCP tools, action policies, approval boundaries, audit events, and workflow adapters.
-- **RAG and retrieval systems:** document ingestion, chunking, TF-IDF and dense retrieval, source attribution, grounded generation, and retrieval evaluation.
-- **LLM evaluation infrastructure:** deterministic retrieval/citation metrics, semantic judges, captured runs, baseline-vs-candidate regression analysis, and quality gates.
-- **Backend and automation:** FastAPI, Pydantic, REST APIs, n8n, Playwright, structured data pipelines, document extraction, and browser workflows.
-- **Engineering quality:** pytest, GitHub Actions, Ruff, strict mypy in the evaluation harness, versioned JSON contracts, offline fixtures, and reproducible builds.
+## Featured projects
 
-## Featured Engineering Projects
+### [MCP Action Gateway](https://github.com/pranay-eligeti/mcp-action-gateway)
+Lets a model call real actions without trusting it to authorise them. External actions need a person's approval outside the protocol: signed, single-use, expiring, and bound to the exact message, mode and destination. Delivery is simulated unless live mode is chosen, and every outcome is audited.
 
-| Project | Implemented engineering |
+### [AI Evaluation Harness](https://github.com/pranay-eligeti/ai-evaluation-harness)
+Scores RAG and LLM output on retrieval, citations and answers, compares a candidate run with a baseline, and fails CI when a quality gate is missed. Offline by default, with optional OpenAI and Anthropic judges. Strictly typed.
+
+### [RAG Knowledge Assistant](https://github.com/pranay-eligeti/rag-knowledge-assistant)
+Ingests documents, retrieves with TF-IDF or a local sentence-transformer, quotes answers from their sources and can refuse when evidence is weak. A labelled question set runs through the evaluation harness in CI, with its limits written down.
+
+## What I work on
+
+| Area | In these repositories |
 | --- | --- |
-| **[AI Evaluation Harness](https://github.com/pranay-eligeti/ai-evaluation-harness)** | Python RAG/LLM evaluation framework with Recall@K, Precision@K, MRR, citation/answer metrics, semantic relevance/groundedness judges, OpenAI/Anthropic adapters, captured runs, case-level regression diffs, absolute/regression gates, CLI reports, strict typing, packaging, and CI. |
-| **[RAG Knowledge Assistant](https://github.com/pranay-eligeti/rag-knowledge-assistant)** | PDF/Markdown/text ingestion, overlapping chunks, TF-IDF retrieval, optional dense retrieval, structured citations, FastAPI endpoints, optional OpenAI generation, offline capture export, and retrieval/API tests. |
-| **[MCP Action Gateway](https://github.com/pranay-eligeti/mcp-action-gateway)** | Typed MCP tools/resources, allowlisted actions, approval checks, audit events, protected webhook dispatch, and in-memory protocol tests. |
-| **[Healthcare Lead Automation](https://github.com/pranay-eligeti/healthcare-lead-automation)** | Configurable Python/pandas pipeline with filtering, contact normalization, deduplication, validation, anomaly flags, reproducible outputs, tests, and CI using public-safe fixtures. |
-| **[Spreadsheet-Driven Browser Automation](https://github.com/pranay-eligeti/simplepractice-form-automation)** | Excel ingestion, field validation, asynchronous Playwright automation, success verification, per-record recovery, structured logging, and offline browser tests. |
+| **Applied AI** | Retrieval-augmented generation, LLM and retrieval evaluation, Model Context Protocol tools |
+| **Automation and API integration** | n8n webhook delivery, approval workflows, safe handling of failures and secrets |
+| **Software engineering** | Python, FastAPI, Pydantic, pytest, Ruff, mypy, GitHub Actions |
+| **Data pipelines** | Document ingestion, versioned JSON and JSONL contracts, reproducible exports |
+| **Machine learning** | Comparing sparse and dense retrieval with separate tuning and test splits |
 
-Additional work: [Document AI EOB Extractor](https://github.com/pranay-eligeti/pdf-eob-extractor), [Healthcare Listing Acquisition](https://github.com/pranay-eligeti/google-maps-healthcare-scraper), and [SpecTrace](https://github.com/pranay-eligeti/spectrace), my academic major-project concept for AI-assisted software verification and requirements traceability.
+At work (private code) I have also built n8n and Power Automate workflows, CRM migrations and reporting dashboards.
 
-## Core Stack
+## Currently developing
 
-**AI / LLM:** OpenAI SDK & API, Anthropic SDK & API, RAG, LLM evaluation, MCP, tool calling, structured outputs.
+I am building further practical depth in Machine Learning, Deep Learning and MLOps through ongoing coursework and hands-on exercises with TensorFlow, Keras, PyTorch, MLflow and LangGraph.
 
-**Backend / Python:** Python, FastAPI, Pydantic, pandas, SQL, REST APIs, JSON, webhooks.
+## Research
 
-**Automation:** n8n, Playwright, openpyxl, data pipelines, browser automation, document extraction.
+SpecTrace is my final-year research project on tracing software requirements to code and test evidence. Its source code is not published.
 
-**Quality / Delivery:** pytest, GitHub Actions, Ruff, mypy, Git, packaging, deterministic fixtures, regression gates.
+## Contact
 
-## Engineering Focus
-
-I am especially interested in roles where AI systems have to do more than generate text: retrieve evidence, call tools, expose APIs, pass quality gates, handle failures, and integrate safely with real workflows.
-
-Current growth areas include cloud deployment, containers/Kubernetes, observability/tracing, production databases, and deeper backend/system-design skills.
-
-## Connect
-
-[LinkedIn](https://www.linkedin.com/in/pranay-eligeti) · [GitHub](https://github.com/pranay-eligeti) · [Email](mailto:pranayyeligeti@gmail.com)
-
-Open to full-time, part-time, contract, freelance, remote, hybrid, and on-site opportunities across Applied AI, AI Automation, Python Engineering, RAG/GenAI, agentic systems, backend AI services, and workflow integration.
+[LinkedIn](https://www.linkedin.com/in/pranay-eligeti) · Open to remote full-time, part-time, contract and freelance roles.
