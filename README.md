@@ -31,7 +31,8 @@ Hourly taxi demand by zone, built from 40 million public trips. Gradient boostin
 | Area | Projects |
 | --- | --- |
 | **LLM applications** | [Read-only text-to-SQL](https://github.com/pranay-eligeti/read-only-text-to-sql) · [Prompt regression evaluator](https://github.com/pranay-eligeti/prompt-regression-evaluator) · [Chatbot with user-controlled memory](https://github.com/pranay-eligeti/persistent-memory-chatbot) · [Semantic notes search](https://github.com/pranay-eligeti/semantic-notes-search) · [Timestamped transcript summarizer](https://github.com/pranay-eligeti/timestamped-video-summarizer) · [RAG Knowledge Assistant](https://github.com/pranay-eligeti/rag-knowledge-assistant) |
-| **Machine learning** | [Seismic activity forecast lab](https://github.com/pranay-eligeti/seismic-activity-forecast-lab), a historical-rate study, not earthquake prediction · [Rocket landing simulator](https://github.com/pranay-eligeti/rocket-landing-rl-simulator) (reinforcement learning) · [Offline image captioner](https://github.com/pranay-eligeti/open-source-image-captioner) |
+| **Data engineering** | [Job market data platform](https://github.com/pranay-eligeti/job-market-data-platform): public listings in a PostgreSQL star schema, with quarantine, history and quality gates |
+| **Machine learning** | [Complaint routing](https://github.com/pranay-eligeti/complaint-routing-ml), text classification that sends unsure cases to a person · [Seismic activity forecast lab](https://github.com/pranay-eligeti/seismic-activity-forecast-lab), a historical-rate study, not earthquake prediction · [Rocket landing simulator](https://github.com/pranay-eligeti/rocket-landing-rl-simulator) (reinforcement learning) · [Offline image captioner](https://github.com/pranay-eligeti/open-source-image-captioner) |
 
 Every project states its limits. Most use small test sets that I wrote with AI assistance, so treat the scores as evidence that the method works, not as general benchmarks.
 
