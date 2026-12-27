@@ -2,7 +2,7 @@
 
 **Applied AI & Automation Engineer** · Generative AI · Machine Learning · Data Engineering
 
-Mumbai · Open to remote work
+Mumbai · Open to remote work · [Portfolio website](https://pranay-eligeti.github.io)
 
 I build AI, automation and data software that can be checked: agents whose actions a person or plain code approves, answers that cite their page, models measured against simple baselines, and tests that run on every push. I work remotely in US healthcare operations and am a final-year B.E. Computer Engineering student (graduating March 2027).
 
